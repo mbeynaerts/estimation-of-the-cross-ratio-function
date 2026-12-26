@@ -1,0 +1,12 @@
+# targets stores (one per simulation scenario, created by run.R)
+*_cens*_*_ps/
+*_cens*_*_bs/
+_targets/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# macOS
+.DS_Store
