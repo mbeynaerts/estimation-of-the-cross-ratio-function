@@ -12,5 +12,19 @@
 ## Repository and reuse information
 
 This open access repository accompanies the article "Estimation of the cross ratio function using penalized tensor product splines” (Beynaerts et al.). It provides all data and code needed to repeat the analyses and reproduce the figures.
-When using the code and/or data available here, please refer to the project license and cite the article.
+When using the code and/or data available here, please refer to the project license and cite the article using the following citation:
+
+Beynaerts et al. "Estimation of the cross ratio function using penalized tensor product splines". Lifetime Data Analysis 2027.
+
+```
+@article{beynaerts2027,
+title = {Estimation of the cross ratio function using penalized tensor product splines},
+journal = {Lifetime Data Analysis},
+author = {Beynaerts, Miguel and Abrams, Steven and Hens, Niel and Verhasselt, Anneleen},
+year = {2027}
+}
+```
+
+## Content description
+
 
